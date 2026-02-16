@@ -1,0 +1,39 @@
+honors:
+  - title: "Best Scientific Presentation Award"
+    organization: "Federation of Asian Veterinary Associations Congress (FAVA)"
+    year: "2024"
+
+  # NOTE: Enable CJK font in cv-style.sty to display Korean: 한국을 빛낸 사람들
+  - title: 'Selected for "People Who Brightened Korea" (BRIC Honoree)'
+    organization: "Biological Research Information Center (BRIC)"
+    year: "2023"
+
+  - title: "Young Scientist Award"
+    organization: "International Conference of the Korean Society for Molecular and Cellular Biology (KSMCB)"
+    year: "2022"
+
+scholarships:
+  - title: "Brain Korea 21 Plus"
+    organization: "Seoul National University"
+    period: "2019.1 – 2022.2"
+    amount: "\\won 51,200,000"
+
+  - title: "Research Support"
+    organization: "Dankook University"
+    period: "2016.1 \\& 2017.1"
+    amount: "\\won 4,125,000"
+
+  - title: "Fostering Excellence in Science and Engineering"
+    organization: "Dankook University"
+    period: "2015.1"
+    amount: "\\won 2,212,000"
+
+  - title: "Chem-Bio Global Talent Development"
+    organization: "Dankook University"
+    period: "2014.2 \\& 2015.2"
+    amount: "\\won 2,000,000"
+
+  - title: "Academic Excellence"
+    organization: "Dankook University"
+    period: "2014.2 – 2015.2"
+    amount: "\\won 3,984,000"

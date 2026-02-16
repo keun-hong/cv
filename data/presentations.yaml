@@ -1,0 +1,62 @@
+oral:
+  - event: "SNU College of Veterinary Medicine Education, Research & Development (ERD) Day"
+    title: "Gencube: Centralized retrieval and integration of omics data from leading databases."
+    date: "15 November 2024"
+    location: "Seoul, KR"
+
+  - event: "Federation of Asian Veterinary Associations Congress (FAVA)"
+    title: "Gencube: Efficient Retrieval, Download, and Unification of Genomic Data from Leading Biodiversity Databases."
+    date: "27 October 2024"
+    location: "Gangwon-do, KR"
+
+  - event: "SNU College of Veterinary Medicine Education, Research & Development (ERD) Day"
+    title: "Integrative mapping of the dog epigenome: Reference annotation for comparative intertissue and cross-species studies."
+    date: "16 December 2022"
+    location: "Seoul, KR"
+
+  - event: "International Conference of the Korean Society for Molecular and Cellular Biology (KSMCB)"
+    title: "Integrative mapping of the dog epigenome: Reference annotation for comparative intertissue and cross-species studies."
+    date: "30 September 2022"
+    location: "Jeju, KR"
+
+poster:
+  - event: "Korean Society for Molecular and Cellular Biology (KSMCB) Epigenomics Division Symposium"
+    title: "Problemregion: Integrative pipeline and database for identifying anomalous regions in genome assemblies across diverse species."
+    date: "11 December 2024"
+    location: "Gangwon-do, KR"
+
+  - event: "Federation of Asian Veterinary Associations Congress (FAVA)"
+    title: "Blackcube: Integrative blacklist and greenscreen database for genome assemblies of diverse model species."
+    date: "27 October 2024"
+    location: "Daejeon, KR"
+
+  - event: "International Conference of the Korean Society for Molecular and Cellular Biology (KSMCB)"
+    title: "Integrative mapping of the dog epigenome: Reference annotation for comparative intertissue and cross-species studies."
+    date: "30 September 2022"
+    location: "Jeju, KR"
+
+  - event: "Korea Genome Organization (KOGO) Winter Symposium"
+    title: "Systematic analysis of genome-wide transcription factor binding sites in multiple cell lines."
+    date: "05 February 2015"
+    location: "Gangwon-do, KR"
+
+invited:
+  - event: "Center for Genome Engineering, Institute for Basic Science"
+    title: "Comparative Multi-omics Across Diverse Species: Paving the Way for Genomic Innovations."
+    date: "05 August 2025"
+    location: "Daejeon, KR"
+
+  - event: "Advanced Comparative Medicine (Graduate Course), College of Veterinary Medicine, Seoul National University"
+    title: "Comparative mammalian and dog genomics."
+    date: "25 October 2023"
+    location: "Seoul, KR"
+
+  - event: "Academic Webinar by the Biological Research Information Center (BRIC)"
+    title: "Integrative mapping of the dog epigenome: Reference annotation for comparative intertissue and cross-species studies."
+    date: "12 October 2023"
+    location: "Online"
+
+  - event: "The 1st THE HOOK One-Day Camp (AI+BIO) for High School Students"
+    title: "Comparative genomics for genomic innovation."
+    date: "15 August 2023"
+    location: "Seoul, KR"

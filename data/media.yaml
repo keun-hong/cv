@@ -1,0 +1,18 @@
+# Media entries: source_name will be the clickable link text
+- headline: '"Scientists unlock the dog epigenome"'
+  context: "highlight by"
+  source_name: "AAAS EurekAlert"
+  url: "https://www.eurekalert.org/news-releases/994987"
+  year: "2023"
+
+- headline: '"Researchers create EpiC Dog, a reference tool for canine epigenetics"'
+  context: "science communication article by Justin Jackson in"
+  source_name: "Phys.org"
+  url: "https://phys.org/news/2023-07-epic-dog-tool-canine-epigenetics.html"
+  year: "2023"
+
+- headline: '"Prof. Jueng Soo You''s team at Konkuk University College of Medicine identifies the genetic mechanism underlying liver cancer development"'
+  context: "science communication article by Seung-Hwan Lee in"
+  source_name: "The University Journal"
+  url: "https://m.dhnews.co.kr/news/view/179522668215231"
+  year: "2021"

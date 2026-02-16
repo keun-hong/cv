@@ -1,0 +1,71 @@
+# † indicates equal contribution
+# highlight_author will be auto-bolded in the output
+
+highlight_author: "Son KH"
+highlight_author_alt: "Son K"  # used in older publications
+
+first_author:
+  - authors: "Son KH and Cho J"
+    year: 2025
+    title: "Gencube: Centralized retrieval and integration of multi-omics resources from leading databases."
+    journal: "Bioinformatics"
+    doi: "https://doi.org/10.1093/bioinformatics/btaf128"
+    equal_contribution: false
+
+  - authors: "Son KH{\\dag}, Aldonza MBD{\\dag}, Nam AR{\\dag}, Lee K, Lee J, Shin K, Kang K, and Cho J"
+    year: 2023
+    title: "Integrative mapping of the dog epigenome: reference annotation for comparative intertissue and cross-species studies."
+    journal: "Science Advances"
+    doi: "https://doi.org/10.1126/sciadv.ade3399"
+    equal_contribution: true
+
+  - authors: "Hong SH{\\dag}, Son KH{\\dag}, Ha SY, Wee TI, Choi SK, Won JE, Han HD, Ro Y, Park Y, Eun JW, Nam SW, Han J, Kang K, and You JS"
+    year: 2021
+    title: "Nucleoporin 210 Serves a Key Scaffold for SMARCB1 in Liver Cancer."
+    journal: "Cancer Research"
+    doi: "https://doi.org/10.1158/0008-5472.CAN-20-0568"
+    equal_contribution: true
+
+  - authors: "Son K{\\dag}, Yu S{\\dag}, Shin W, Han K, and Kang K"
+    year: 2018
+    title: "A Simple Guideline to Assess the Characteristics of RNA-Seq Data."
+    journal: "BioMed Research International"
+    doi: "https://doi.org/10.1155/2018/2906292"
+    equal_contribution: true
+
+co_author:
+  - authors: "Lee J, Lee D, Shin K, Son KH, and Cho J"
+    year: 2025
+    title: "CEBPD Regulates CD47 and MAP4K4 via Chromatin Accessibility in Canine Mammary Tumor Monocytes."
+    journal: "Scientific Reports"
+    doi: "https://doi.org/10.1038/s41598-025-06296-z"
+
+  - authors: "Kim C, Lee K, Son KH, Shin T, and Cho J"
+    year: 2024
+    title: "Extracellular vesicle-mediated transfer of miRNA-1 from primary tumor repress distant metastasis growth."
+    journal: "Experimental \\& Molecular Medicine"
+    doi: "https://doi.org/10.1038/s12276-024-01181-7"
+
+  - authors: "Kim HS{\\dag}, Na MJ{\\dag}, Son KH, Yang HD, Kim SY, Shin E, Ha JW, Jeon S, Kang K, Moon K, Park WS, and Nam SW"
+    year: 2023
+    title: "ADAR1-dependent miR-3144-3p editing simultaneously induces MSI2 expression and suppresses SLC38A4 expression in liver cancer."
+    journal: "Experimental \\& Molecular Medicine"
+    doi: "https://doi.org/10.1038/s12276-022-00916-8"
+
+  - authors: "Yoon Y{\\dag}, You JS{\\dag}, Kim T, Ahn WJ, Kim MJ, Son KH, Ricarte D, Ortiz D, Lee S*, and Lee H"
+    year: 2022
+    title: "Senescence and impaired DNA damage responses in alpha-synucleinopathy models."
+    journal: "Experimental \\& Molecular Medicine"
+    doi: "https://doi.org/10.1038/s12276-022-00727-x"
+
+  - authors: "Kim SY, Shen Q, Son K, Kim HS, Yang HD, Na MJ, Shin E, Yu S, Kang K, You JS, Yu K, Jeong SM, Lee EK, Ahn YM, Park WS, and Nam SW"
+    year: 2021
+    title: "SMARCA4 oncogenic potential via IRAK1 enhancer to activate Gankyrin and AKR1B10 in liver cancer."
+    journal: "Oncogene"
+    doi: "https://doi.org/10.1038/s41388-021-01875-6"
+
+  - authors: "Lee K{\\dag}, Park H{\\dag}, Son KH, Shin T, and Cho J"
+    year: 2018
+    title: "Transcriptome Signatures of Canine Mammary Gland Tumors and Its Comparison to Human Breast Cancers."
+    journal: "Cancers"
+    doi: "https://doi.org/10.3390/cancers10090317"

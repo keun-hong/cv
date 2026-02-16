@@ -1,0 +1,19 @@
+- name: "Je-Yoel Cho"
+  relation: "Ph.D advisor"
+  email: "jeycho@snu.ac.kr"
+  title: "Dean, College of Veterinary Medicine, Seoul National University"
+
+- name: "Keunsoo Kang"
+  relation: "M.S. advisor; PhD thesis committee jury"
+  email: "kangk1204@dankook.ac.kr"
+  title: "Associate Professor, Department of Microbiology, College of Natural Sciences, Dankook University"
+
+- name: "Jueng Soo You"
+  relation: "Collaborator; PhD thesis committee jury"
+  email: "jsyou@kku.ac.kr"
+  title: "Professor, Research Institute of Medical Science, Konkuk University"
+
+- name: "Suk Woo Nam"
+  relation: "Collaborator"
+  email: "swnam@catholic.ac.kr"
+  title: "Professor, Department of Pathology, College of Medicine, Catholic University"

@@ -1,0 +1,17 @@
+- category: "Programming"
+  details: "Python, R, Bash"
+
+- category: "Pipeline and Tool Management"
+  details: "Nextflow \\& nf-core, Git, Conda, Docker, Singularity"
+
+- category: "Multi-omics data processing"
+  details: "Genome (WGS \\& WES), Transcriptome (bulk \\& single-cell RNA-seq), Epigenome (TF \\& histone ChIP-seq, MBD-seq, ATAC-seq, CLIP-seq), 3D chromatin structure (ChIA-PET), Proteome (LC-MS/MS)"
+
+- category: "Field Work"
+  details: ">300 vaccine and therapeutic injections administered to human subjects; >50 intravenous (IV) lines placed in human patients (as a military medic)"
+
+- category: "Bench Work"
+  details: ">200 hours of organoid and cell culture; >50 isolations of PBMCs from blood samples; Hypoxia culture (H35 Hypoxystation); Microscopy (EVOS M7000); Automated liquid handling (epMotion 5075 VAC)"
+
+- category: "Molecular Biology"
+  details: "qPCR, cloning, transfection \\& transduction, Western blot"

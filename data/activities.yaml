@@ -1,0 +1,30 @@
+editorial:
+  - role: "Topic Editor"
+    journal: "Frontiers in Genome Editing"
+    topic: '"Epigenome Editing to Overcome Hormone Therapy Resistance in Breast Cancer"'
+    period: "2025 – Present"
+
+peer_review:
+  - journal: "Nature Communications"
+    note: "Ad hoc, 1 manuscript"
+  - journal: "International Journal of Molecular Sciences"
+    note: "1"
+  - journal: "Gene"
+    note: "1"
+  - journal: "Genes \\& Genomics"
+    note: "2"
+
+administrative:
+  - role: "Facility Manager"
+    institution: "Comparative Medicine Disease Research Center (CDRC), Seoul National University"
+    period: "2021 – 2023"
+
+  - role: "Website Administrator"
+    institution: "CDRC, Seoul National University"
+    period: "2020 – 2025"
+    url: "https://keun-hong.github.io/lablife/website/"
+
+  - role: "NAS Server Administrator"
+    institution: "CDRC, Seoul National University"
+    period: "2020 – 2025"
+    url: "https://keun-hong.github.io/lablife/nas/"

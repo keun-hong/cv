@@ -1,0 +1,291 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{cv-style}[2025/09/24 Custom Academic CV Style]
+
+% ============================================================
+% PACKAGES
+% ============================================================
+\RequirePackage[a4paper, left=1.5cm, right=1.5cm, top=1.5cm, bottom=1.5cm]{geometry}
+\RequirePackage{fontspec}
+\RequirePackage{titlesec}
+\RequirePackage{enumitem}
+\RequirePackage{tabularx}
+\RequirePackage{array}
+\RequirePackage{xcolor}
+\RequirePackage{hyperref}
+\RequirePackage{fancyhdr}
+\RequirePackage{lastpage}
+\RequirePackage{etoolbox}
+\RequirePackage{parskip}
+\RequirePackage{multirow}
+\RequirePackage{longtable}
+\RequirePackage{graphicx}
+\RequirePackage{ragged2e}
+\RequirePackage{needspace}
+
+% ============================================================
+% COLORS
+% ============================================================
+\definecolor{linkblue}{RGB}{0, 102, 204}
+\definecolor{sectioncolor}{RGB}{0, 0, 0}
+\definecolor{rulecolor}{RGB}{0, 0, 0}
+\definecolor{graytext}{RGB}{100, 100, 100}
+
+% ============================================================
+% FONTS
+% ============================================================
+\setmainfont{TeX Gyre Termes}
+\newfontfamily{\FAFont}{FontAwesome}
+% CJK text: use \cjk{} for Korean characters
+% On systems with CJK fonts installed, uncomment the line below:
+% \newfontfamily{\CJKFont}{Noto Sans CJK KR}
+% \renewcommand{\cjk}[1]{{\CJKFont #1}}
+\newcommand{\cjk}[1]{#1}  % passthrough (requires CJK font for Korean chars)
+
+% Korean Won sign (₩)
+\newcommand{\won}{KRW~}
+
+% Icon definitions using user-provided logo images
+\newcommand{\iconHeight}{0.9em}
+\newcommand{\faEnvelope}{\raisebox{-0.15em}{\includegraphics[height=\iconHeight]{data/image/logo_mail.png}}}
+\newcommand{\faGithub}{\raisebox{-0.15em}{\includegraphics[height=\iconHeight]{data/image/logo_github.png}}}
+\newcommand{\faLinkedin}{\raisebox{-0.15em}{\includegraphics[height=\iconHeight]{data/image/logo_linkedin.png}}}
+\newcommand{\faXTwitter}{\raisebox{-0.15em}{\includegraphics[height=\iconHeight]{data/image/logo_x.png}}}
+\newcommand{\faOrcid}{\raisebox{-0.15em}{\includegraphics[height=\iconHeight]{data/image/logo_orcid.png}}}
+\newcommand{\faYoutube}{\raisebox{-0.15em}{\includegraphics[height=\iconHeight]{data/image/logo_youtube.png}}}
+% Scholar uses FontAwesome graduation-cap (no user logo provided)
+\newcommand{\faGraduationCap}{{\FAFont\symbol{"F19D}}}
+
+% ============================================================
+% HYPERLINKS
+% ============================================================
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkblue,
+    urlcolor=linkblue,
+    citecolor=linkblue,
+    pdfauthor={Keun Hong Son},
+    pdftitle={Curriculum Vitae - Keun Hong Son},
+}
+
+% ============================================================
+% PAGE STYLE
+% ============================================================
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[R]{\small\textcolor{graytext}{Page \thepage\ of \pageref{LastPage}}}
+
+% ============================================================
+% SECTION FORMATTING
+% ============================================================
+% Custom section title: UPPERCASE text + solid line extending to right margin
+\newcommand{\sectionlinewith}[1]{%
+    \MakeUppercase{#1}%
+    \ \leavevmode\leaders\hrule height 0.5pt\hfill\kern0pt%
+}
+\titleformat{\section}[block]
+    {\needspace{10\baselineskip}\large\bfseries\color{sectioncolor}}  % format
+    {}                                                % label
+    {0em}                                             % sep
+    {\sectionlinewith}                                % before-code (title + rule on same line)
+
+\titlespacing*{\section}{0pt}{1em}{0.5em}
+
+% Subsection (e.g., Oral Presentations, Poster Presentations)
+\titleformat{\subsection}
+    {\needspace{6\baselineskip}\normalsize\bfseries}
+    {}
+    {0em}
+    {}
+
+\titlespacing*{\subsection}{0pt}{0.6em}{0.3em}
+
+% ============================================================
+% CUSTOM COMMANDS
+% ============================================================
+
+% --- Header ---
+\newcommand{\cvname}[1]{%
+    {\LARGE\bfseries #1}\par\vspace{0.3em}%
+}
+
+\newcommand{\cvcontact}[5]{%
+    % #1=email, #2=website, #3=github, #4=twitter, #5=linkedin
+    \faEnvelope\ \href{mailto:#1}{#1}%
+    \hspace{1.2em}%
+    \faGlobe\ \href{https://#2}{#2}%
+    \hspace{1.2em}%
+    \faGithub\ \href{https://github.com/#3}{#3}%
+    \hspace{1.2em}%
+    \faTwitter\ \href{https://x.com/#4}{@#4}%
+    \hspace{1.2em}%
+    \faLinkedin\ \href{https://linkedin.com/in/#5}{#5}%
+    \par
+}
+
+\newcommand{\cvupdated}[1]{%
+    \vspace{0.2em}%
+    {\small\textcolor{graytext}{Updated: #1}}\par%
+}
+
+% --- Entry with date on right ---
+\newcommand{\cventry}[2]{%
+    \noindent\begin{tabularx}{\textwidth}{@{}X r@{}}
+    #1 & #2 \\
+    \end{tabularx}\par\vspace{0.2em}%
+}
+
+% --- Education entry ---
+\newcommand{\cveducation}[3]{%
+    % #1=degree, #2=institution, #3=dates
+    \noindent\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{#1} & #3 \\
+    \multicolumn{2}{@{}X@{}}{#2} \\
+    \end{tabularx}\par\vspace{0.3em}%
+}
+
+% --- Experience entry ---
+\newcommand{\cvexperience}[5]{%
+    % #1=title, #2=advisor, #3=institution, #4=topics, #5=dates
+    \noindent\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{#1, #2} & #5 \\
+    \multicolumn{2}{@{}X@{}}{#3} \\
+    \multicolumn{2}{@{}X@{}}{\textit{Research topics: #4}} \\
+    \end{tabularx}\par\vspace{0.3em}%
+}
+
+% --- Publication entry ---
+\newcounter{pubcounter}
+\newcommand{\resetpubcounter}{\setcounter{pubcounter}{0}}
+% With DOI link: \cvpublink{authors}{year}{title}{journal}{doi_url}
+\newcommand{\cvpublink}[5]{%
+    \stepcounter{pubcounter}%
+    \noindent\makebox[2em][r]{\thepubcounter.}\hspace{0.5em}%
+    \begin{minipage}[t]{\dimexpr\textwidth-2.5em}%
+    #1 (#2). ``#3''\\
+    \href{#5}{\textit{#4}}%
+    \end{minipage}\par\vspace{0.4em}%
+}
+% Without DOI link: \cvpubplain{authors}{year}{title}{journal}
+\newcommand{\cvpubplain}[4]{%
+    \stepcounter{pubcounter}%
+    \noindent\makebox[2em][r]{\thepubcounter.}\hspace{0.5em}%
+    \begin{minipage}[t]{\dimexpr\textwidth-2.5em}%
+    #1 (#2). ``#3''\\
+    \textit{#4}%
+    \end{minipage}\par\vspace{0.4em}%
+}
+
+% --- Presentation entry ---
+\newcommand{\cvpresentation}[4]{%
+    % #1=event, #2=title, #3=date, #4=location
+    \noindent\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{#1}. #2 & \\
+    \multicolumn{2}{@{}X@{}}{\textit{#3, #4}} \\
+    \end{tabularx}\par\vspace{0.2em}%
+}
+
+% --- Award/Honor entry ---
+\newcommand{\cvaward}[3]{%
+    % #1=title, #2=organization, #3=year
+    \noindent\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{#1} & #3 \\
+    \multicolumn{2}{@{}X@{}}{#2} \\
+    \end{tabularx}\par\vspace{0.2em}%
+}
+
+% --- Scholarship entry ---
+\newcommand{\cvscholarship}[4]{%
+    % #1=title, #2=organization, #3=period, #4=amount
+    \noindent\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{#1} & #3 \\
+    #2 & #4 \\
+    \end{tabularx}\par\vspace{0.2em}%
+}
+
+% --- Media entry (with link on source name) ---
+% \cvmedialink{headline}{context}{source_name}{url}{year}
+\newcommand{\cvmedialink}[5]{%
+    \noindent\begin{tabularx}{\textwidth}{@{}X r@{}}
+    #1, #2 \href{#4}{#3} & #5 \\
+    \end{tabularx}\par\vspace{0.2em}%
+}
+% \cvmediaplain{headline}{context}{source_name}{year}
+\newcommand{\cvmediaplain}[4]{%
+    \noindent\begin{tabularx}{\textwidth}{@{}X r@{}}
+    #1, #2 #3 & #4 \\
+    \end{tabularx}\par\vspace{0.2em}%
+}
+
+% --- Teaching entry ---
+\newcommand{\cvteaching}[3]{%
+    % #1=role, #2=institution, #3=dates
+    \noindent\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{#1} & #3 \\
+    \multicolumn{2}{@{}X@{}}{#2} \\
+    \end{tabularx}\par\vspace{0.2em}%
+}
+
+% --- Skill entry ---
+\newcommand{\cvskill}[2]{%
+    % #1=category, #2=details
+    \noindent\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{6cm} X@{}}
+    #1 & #2 \\
+    \end{tabularx}\par\vspace{0.1em}%
+}
+
+% --- Membership entry ---
+\newcommand{\cvmembership}[3]{%
+    % #1=organization, #2=role, #3=period
+    \noindent\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{#1} & #3 \\
+    \multicolumn{2}{@{}X@{}}{#2} \\
+    \end{tabularx}\par\vspace{0.2em}%
+}
+
+% --- Reference entry ---
+\newcommand{\cvreference}[5]{%
+    % #1=number, #2=name, #3=relation, #4=email, #5=title
+    \noindent #1. \textbf{#2} (#3); \href{mailto:#4}{#4}\\
+    \hspace*{1.2em}#5\par\vspace{0.3em}%
+}
+
+% --- Peer review entry ---
+\newcommand{\cvreview}[2]{%
+    % #1=journal, #2=note
+    \noindent\hspace{1em}#1 (#2)\par\vspace{0.1em}%
+}
+
+% --- Editorial entry ---
+\newcommand{\cveditorial}[4]{%
+    % #1=role, #2=journal, #3=topic, #4=period
+    \noindent\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{#1, #2} & #4 \\
+    \multicolumn{2}{@{}X@{}}{#3} \\
+    \end{tabularx}\par\vspace{0.2em}%
+}
+
+% --- Administrative entry ---
+\newcommand{\cvadmin}[3]{%
+    % #1=role, #2=institution, #3=period
+    \noindent\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{#1} & #3 \\
+    \multicolumn{2}{@{}X@{}}{#2} \\
+    \end{tabularx}\par\vspace{0.2em}%
+}
+\newcommand{\cvadminlink}[4]{%
+    % #1=role, #2=institution, #3=period, #4=url
+    \noindent\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{\href{#4}{#1}} & #3 \\
+    \multicolumn{2}{@{}X@{}}{#2} \\
+    \end{tabularx}\par\vspace{0.2em}%
+}
+
+% --- Research interest keyword entry ---
+\newcommand{\cvkeyword}[2]{%
+    % #1=category, #2=details
+    \noindent\textbf{#1}\\
+    \hspace*{1em}#2\par\vspace{0.2em}%
+}
+
+\endinput
