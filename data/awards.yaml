@@ -13,6 +13,11 @@ honors:
     year: "2022"
 
 scholarships:
+  - title: "InnoCORE"
+    organization: "Regenerative Medical Research Institute for Aging-related Diseases (reMRI), KAIST"
+    period: "2026.5 – present"
+    amount: ""
+
   - title: "Brain Korea 21 Plus"
     organization: "Seoul National University"
     period: "2019.1 – 2022.2"

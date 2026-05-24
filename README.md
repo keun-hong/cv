@@ -6,8 +6,8 @@ Academic CV managed with LaTeX + YAML, version-controlled via Git.
 
 ```
 cv/
-├── CV_KeunHongSon_YYMMDD.pdf  # Latest PDF (auto-dated)
-├── previous/                   # Older versions (auto-archived)
+├── CV_KeunHongSon.pdf          # Latest PDF (stable name for web linking)
+├── previous/                   # Dated archive (CV_KeunHongSon_YYMMDD.pdf per build)
 ├── cv.tex                      # Main LaTeX document
 ├── cv-style.sty                # Custom style package
 ├── data/                       # CV content in YAML format (edit these!)
@@ -37,9 +37,9 @@ cv/
 
 1. Edit the relevant YAML file in `data/`
 2. Run `make cv`
-3. The latest PDF appears at the repo root as `CV_KeunHongSon_YYMMDD.pdf`
+3. The latest PDF is always at the repo root as `CV_KeunHongSon.pdf` (stable filename — safe to link from a personal website).
 
-Any previously generated PDF (with a different date) is automatically moved to `previous/`.
+Every build also drops a dated archive copy `CV_KeunHongSon_YYMMDD.pdf` into `previous/`.
 
 ## Requirements
 
@@ -80,8 +80,7 @@ Then run `make cv` to rebuild. The author name "Son KH" / "Son K" is automatical
 ## Features
 
 - **YAML data separation**: All CV content lives in editable YAML files
-- **Auto-dated output**: PDF filename and "Updated" date reflect the build date
-- **Version archiving**: Previous PDFs are automatically moved to `previous/`
+- **Stable + dated output**: Root has a stable `CV_KeunHongSon.pdf` for web links; `previous/` keeps a dated `CV_KeunHongSon_YYMMDD.pdf` archive per build. The header "Updated" date reflects the build date.
 - **Hyperlinked entries**: DOI links on publications, URLs on media and administrative roles
 - **Custom header**: Profile photo, social/academic icons (GitHub, X, LinkedIn, ORCID, Google Scholar, YouTube)
 - **Page break protection**: `needspace` prevents orphaned section headers at page bottoms

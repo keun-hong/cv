@@ -11,21 +11,25 @@ yaml:
 DATE := $(shell date +%y%m%d)
 OUTNAME = CV_KeunHongSon_$(DATE)
 
-# Step 2: Compile PDF (runs yaml first, moves old PDFs to previous/)
+# Step 2: Compile PDF (runs yaml first; writes stable CV_KeunHongSon.pdf at root,
+# dated archive CV_KeunHongSon_YYMMDD.pdf into previous/)
 cv: yaml
-	@echo "==> Moving old PDFs to previous/..."
 	@mkdir -p previous
+	@echo "==> Sweeping any stray dated PDFs at root into previous/..."
 	@for f in CV_KeunHongSon_*.pdf; do \
-		if [ -f "$$f" ] && [ "$$(basename $$f)" != "$(OUTNAME).pdf" ]; then \
+		if [ -f "$$f" ]; then \
 			mv "$$f" previous/; \
-			echo "  Moved: $$(basename $$f) -> previous/"; \
+			echo "  Moved: $$f -> previous/"; \
 		fi; \
 	done
 	@echo "==> Compiling CV..."
 	xelatex -interaction=nonstopmode -output-directory=build -jobname=$(OUTNAME) cv.tex
 	xelatex -interaction=nonstopmode -output-directory=build -jobname=$(OUTNAME) cv.tex
-	@mv build/$(OUTNAME).pdf ./$(OUTNAME).pdf
-	@echo "==> Done! Output: $(OUTNAME).pdf"
+	@cp build/$(OUTNAME).pdf previous/$(OUTNAME).pdf
+	@cp build/$(OUTNAME).pdf ./CV_KeunHongSon.pdf
+	@echo "==> Done!"
+	@echo "  ./CV_KeunHongSon.pdf       (stable name for web linking)"
+	@echo "  previous/$(OUTNAME).pdf   (dated archive)"
 
 # Clean auxiliary files
 clean:
@@ -34,5 +38,5 @@ clean:
 
 # Clean everything including PDF
 distclean: clean
-	rm -f CV_KeunHongSon_*.pdf
-	rm -f build/CV_KeunHongSon_*.pdf
+	rm -f CV_KeunHongSon.pdf CV_KeunHongSon_*.pdf
+	rm -f build/CV_KeunHongSon*.pdf
